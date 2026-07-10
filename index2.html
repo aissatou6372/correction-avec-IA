@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte tarifaire</title>
+
+    <style>
+        /* Réinitialisation simple */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Style général de la page */
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Carte tarifaire */
+        .pricing-card {
+            width: 100%;
+            max-width: 320px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+            padding: 24px;
+        }
+
+        /* En-tête de la carte */
+        .pricing-card__header {
+            margin-bottom: 20px;
+        }
+
+        .pricing-card__title {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+
+        .pricing-card__price {
+            color: green;
+            font-size: 1.25rem;
+            font-weight: bold;
+        }
+
+        /* Liste des fonctionnalités */
+        .features {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        /* Bouton */
+        .btn {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            background-color: #0066ff;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #004bb5;
+        }
+
+        .btn:focus {
+            outline: 3px solid #99c2ff;
+            outline-offset: 2px;
+        }
+
+        /* Adaptation aux petits écrans */
+        @media (max-width: 480px) {
+            .pricing-card {
+                padding: 20px;
+            }
+
+            .pricing-card__title {
+                font-size: 1.3rem;
+            }
+
+            .pricing-card__price {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Contenu principal -->
+    <main>
+
+        <!-- Carte de tarification -->
+        <article class="pricing-card">
+
+            <!-- En-tête -->
+            <header class="pricing-card__header">
+                <h2 class="pricing-card__title">Basic Plan</h2>
+                <p class="pricing-card__price">$9.99 / mois</p>
+            </header>
+
+            <!-- Liste des fonctionnalités -->
+            <ul class="features">
+                <li>1 GB Storage</li>
+                <li>Basic Support</li>
+                <li>All Core Features</li>
+            </ul>
+
+            <!-- Bouton d'action -->
+            <button class="btn" type="button">
+                Start Trial
+            </button>
+
+        </article>
+
+    </main>
+
+</body>
+</html>
